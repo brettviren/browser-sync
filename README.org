@@ -1,0 +1,9 @@
+#+title: browser-sync
+
+Feed a browser with updates when a watched HTML file changes.
+
+#+begin_example
+uv tool install git+https://github.com/brettviren/browser-sync
+
+browser-sync file-to-watch.html
+#+end_example
